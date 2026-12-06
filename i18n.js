@@ -1,13 +1,13 @@
-/* Biblioteca de enlaces — copy for the language switch.
+/* Sacellum — copy for the language switch.
    Spanish lives in index.html; this file only carries English
    and the few strings that change at runtime in both languages. */
 window.BIB_I18N = {
   en: {
-    'meta.title': 'Biblioteca de enlaces — Your links, finally in order',
+    'meta.title': 'Sacellum — Your links, finally in order',
     'meta.description': 'A local-first library to save, sort and find any link. No accounts and no connection; optional cloud. Android and Windows.',
 
     'skip': 'Skip to content',
-    'brand.aria': 'Biblioteca de enlaces, home',
+    'brand.aria': 'Sacellum, home',
     'nav.aria': 'Main',
     'nav.features': 'Features',
     'nav.scale': 'Scale',
@@ -166,7 +166,7 @@ window.BIB_I18N = {
     'faq.q4': 'What happens if I uninstall the app?',
     'faq.a4': 'Nothing. Your data doesn’t live inside the app: it lives in the library folder. Reinstall it, open that same folder and everything is still there.',
     'faq.q5': 'Why isn’t it on Google Play?',
-    'faq.a5': 'The current version works on a real device folder, which Play Store doesn’t allow for an app like this. It’s distributed as a direct APK. A store build with private storage and export is on the roadmap.',
+    'faq.a5': 'The app works on a real folder on your device and declares the permission as document management, the same way Obsidian does. It ships as a direct APK, and submission to Google Play is planned with that same permission; if the review rejects it, there will be a store build with private storage and export.',
     'faq.q6': 'Is it free?',
     'faq.a6': 'Yes. No accounts, no link limits and no subscription to use the app. The code is Apache-2.0. The only paid part will be cloud sync, optional and end-to-end encrypted: you pay for the service, not for your data.',
 
